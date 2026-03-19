@@ -7,8 +7,8 @@ app = Flask(__name__)
 CORS(app)
 
 # load model dan encoder
-model = joblib.load("../machine_learning/model/model.pkl")
-encoder = joblib.load("../model/station_encoder.pkl")
+model = joblib.load("model.pkl")
+encoder = joblib.load("station_encoder.pkl")
 
 
 @app.route("/predict", methods=["POST"])
